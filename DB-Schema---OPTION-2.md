@@ -49,24 +49,25 @@
 |             |           |                         |
 
 ## Item
-| Column Name | Data Type   | Details      |
-|-------------|-------------|--------------|
-| id          | int         | pk, Not Null |
-| name        | varchar(50) | Not Null     |
-| price       | int         | Not Null     |
-| size        | varchar(50) | Not Null     |
-| gender      | varchar(50) | Not Null     |
-| color       | varchar(50) | Not Null     |
-| ----------- clothes attr. -------------- |
-| category    | varchar(50) |              |
-| condition   | varchar(50) |              |
-| ------------ boots attr. --------------- |
-| lacing      | varchar(50) |              |
-| terrain     | varchar(50) |              |
-| ----------- bindings attr.-------------- |
-| response    | varchar(50)                |
-| response    | varchar(50) |              |
-| ----------- boards attr. --------------- |
-| length      | varchar(50) |              |
-| shape       | varchar(50) |              | 
-| camber      | varchar(50) |              |
+| Column Name | Data Type   | Details                   |
+|-------------|-------------|---------------------------|
+| id          | int         | pk, Not Null              |
+| name        | varchar(50) | Not Null                  |
+| price       | int         | Not Null                  |
+| size        | varchar(50) | Not Null                  |
+| gender      | varchar(50) | Not Null                  |
+| color       | varchar(50) | Not Null                  |
+| type        | int         | fk > item_types, Not Null |
+| ----------- clothes attr. --------------------------- |
+| category    | varchar(50) |             -             |
+| condition   | varchar(50) |             -             |
+| ------------ boots attr. ---------------------------- |
+| lacing      | varchar(50) |             -             |
+| terrain     | varchar(50) |             -             |
+| ----------- bindings attr.--------------------------- |
+| response    | varchar(50) |             -             |
+| response    | varchar(50) |             -             |
+| ----------- boards attr. ---------------------------- |
+| length      | varchar(50) |             -             |
+| shape       | varchar(50) |             -             | 
+| camber      | varchar(50) |             -             |
