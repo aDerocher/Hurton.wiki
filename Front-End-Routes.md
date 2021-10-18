@@ -24,11 +24,8 @@
 | Option 1 | Option 2 | Option 3 |
 |-------------|----------------|-------------|
 | /shop/snowboards | /shop/hardgoods | /shop |
-
-| /shop/bindings | /shop/softgoods |  |
-
-| /shop/boots |  |  |
-
-| /shop/jackets |  |  |
+| /shop/bindings | /shop/softgoods |      -       |
+| /shop/boots |      -       |      -       |
+| /shop/jackets |      -       |      -       |
 
 
