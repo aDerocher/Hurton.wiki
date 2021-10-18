@@ -1,5 +1,6 @@
 ### /
   * Home page of site. Navigation, advertisements, looks nice.
+  * various links to various other parts of the site depending on what is being featured.
 
 ### /users/login
   * Log in as a previously registered user
@@ -15,9 +16,13 @@
 
 ### /users/:id/wishlist
   * View the wishlist of the current user
+  * can add items to the users cart from here
+  * can share withlist (email)
 
 ### /users/:id/cart
   * View the cart of items set for purchase for the current user
+  * remove items from cart
+  * increate items quantity
 
 ### /users/:id/cart/checkout
   * checkout from the store to purchase items in cart
