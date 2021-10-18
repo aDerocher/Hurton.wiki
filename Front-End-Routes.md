@@ -10,14 +10,17 @@
 ### /users/:id
   * view of the session users profile
 
+### /users/:id/edit-info
+  * can edit the users info like address and card numbers.
+
+### /users/:id/wishlist
+  * View the wishlist of the current user
+
 ### /users/:id/cart
   * View the cart of items set for purchase for the current user
 
 ### /users/:id/cart/checkout
   * checkout from the store to purchase items in cart
-
-### /users/:id/wishlist
-  * View the wishlist of the current user
 
 ### /shop
 | Option 1 | Option 2 | Option 3 |
