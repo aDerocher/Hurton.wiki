@@ -9,11 +9,13 @@
 | email       | String(255) | Not Null     |
 | password    | String(24)  | Not Null     |
 | dob         | datetime    |              |
+| cc Info     | varchar(27) |              |
+| address     | varchar(100)|              |
 | created_at  | datetime    | Not Null     |
 | updated_at  | datetime    | Not Null     |
 |             |             |              |
 
-## Wishlist (same layout as cart)
+## Wishlist Item (same layout as cart)
 | Column Name | Data Type | Details                 |
 |-------------|-----------|-------------------------|
 | id          | int       | pk, Not Null            |
@@ -21,7 +23,7 @@
 | item.id     | int       | fk > items.id, Not Null |
 | created_at  | datetime  | Not Null                |
 
-## Cart (same layout as wishlist)
+## Cart Item (same layout as wishlist)
 | Column Name | Data Type | Details                 |
 |-------------|-----------|-------------------------|
 | id          | int       | pk, Not Null            |
@@ -60,6 +62,7 @@
 | gender      | varchar(50) | Not Null                  |
 | color       | varchar(50) | Not Null                  |
 | type        | int         | fk > item_types, Not Null |
+| image       | varchar(999)| Not Null                  |
 | ----------- clothes attr. --------------------------- |
 | category    | varchar(50) |             -             |
 | condition   | varchar(50) |             -             |
@@ -73,3 +76,8 @@
 | length      | varchar(50) |             -             |
 | shape       | varchar(50) |             -             | 
 | camber      | varchar(50) |             -             |
+
+## addl_item_images
+| id         | int           |  pk           -          | 
+| item_id    | int           |  fk > items   -          |
+| image      | varchar(2000) |  Not Null     -          |
