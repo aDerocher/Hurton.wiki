@@ -1,10 +1,14 @@
 * As a user interested in development/teaching/hiring
   * I want to log in as a demo user
     * So I can easily test the full functionality of the site.
+    - [] Demo user button on splash nav/nav
+    - [] Works to log in a demo user
 ---
 * As a new and unregistered user
   * I want to browse the shop for items
     * So I can see if there's anything I like
+    - [] Shop displays all items in a category (can not view 'all' items at once)
+    - [] Bonus: filters that allow user to sort the items they are looking at by gender/size/color
 
 * As a new and unregistered user (or logged in user)
   * I want to add items to my shopping cart
