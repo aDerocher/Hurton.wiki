@@ -64,18 +64,16 @@
 | type        | int         | fk > item_types, Not Null |
 | image       | varchar(999)| Not Null                  |
 | ----------- clothes attr. --------------------------- |
-| category    | varchar(50) |             -             |
-| condition   | varchar(50) |             -             |
+| warmth    | varchar(50) |             -             |
+| waterproofing   | varchar(50) |             -             |
 | ------------ boots attr. ---------------------------- |
 | lacing      | varchar(50) |             -             |
-| terrain     | varchar(50) |             -             |
+| stiffness     | varchar(50) |             -             |
 | ----------- bindings attr.--------------------------- |
 | response    | varchar(50) |             -             |
-| response    | varchar(50) |             -             |
 | ----------- boards attr. ---------------------------- |
-| length      | varchar(50) |             -             |
-| shape       | varchar(50) |             -             | 
-| camber      | varchar(50) |             -             |
+| personality       | varchar(50) |             -             | 
+| terrain     | varchar(50) |             -             |
 
 ## addl_item_images
 | id         | int           |  pk           -          | 
