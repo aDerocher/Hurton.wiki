@@ -1,3 +1,5 @@
+![](https://github.com/aDerocher/Hurton/blob/main/PlanningDocs/DB-Schema.PNG?raw=true)
+
 ## Users
 | Column Name | Data Type   | Details      |
 |-------------|-------------|--------------|
