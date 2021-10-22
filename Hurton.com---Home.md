@@ -13,7 +13,7 @@ Some cool bonus items that are implemented or under construction are:
 * moving items from your wishlist to your cart
 * if you shop as a non-logged in user, you can still add items to your cart and checkout. If while shopping you then create a **new** account, those items will be moved from local storage to your user account cart. (if you log into an existing account, the local storage is cleared and your user account cart is rendered)
 
-## Visit Hurton.com! ==> [Hurton](https://hurton.herokuapp.com/)
+## Visit [Hurton.com](https://hurton.herokuapp.com/)!
 
 ---
 
