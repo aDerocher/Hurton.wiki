@@ -1,4 +1,4 @@
-Welcome to the Hurton wiki!
+### Welcome to the Hurton wiki!
 
 This app is a clone of the [Burton.com](https://burton.com) online snowboard shop. Its core features include:
 
@@ -13,6 +13,14 @@ Some cool bonus items that are implemented or under construction are:
 * moving items from your wishlist to your cart
 * if you shop as a non-logged in user, you can still add items to your cart and checkout. If while shopping you then create a **new** account, those items will be moved from local storage to your user account cart. (if you log into an existing account, the local storage is cleared and your user account cart is rendered)
 
+## Visit Hurton.com! ==> [Hurton](https://hurton.herokuapp.com/)
+
 ---
 
-Below are links to more details about the site
+### Links to more details about the site:
+
+[Database Schema](https://github.com/aDerocher/Hurton/wiki/DB-Schema)
+[Front-End Routes](https://github.com/aDerocher/Hurton/wiki/Front-End-Routes)
+[MVP Features](https://github.com/aDerocher/Hurton/wiki/MVP-Features)
+[User Stories](https://github.com/aDerocher/Hurton/wiki/User-Stories)
+[WireFrames](https://github.com/aDerocher/Hurton/wiki/WireFrames)
