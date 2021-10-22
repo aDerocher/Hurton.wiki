@@ -1,4 +1,4 @@
-### Welcome to the Hurton wiki!
+## Welcome to the Hurton wiki!
 
 This app is a clone of the [Burton.com](https://burton.com) online snowboard shop. Its core features include:
 
