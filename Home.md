@@ -20,7 +20,11 @@ Some cool bonus items that are implemented or under construction are:
 ### Links to more details about the site:
 
 [Database Schema](https://github.com/aDerocher/Hurton/wiki/DB-Schema)
+
 [Front-End Routes](https://github.com/aDerocher/Hurton/wiki/Front-End-Routes)
+
 [MVP Features](https://github.com/aDerocher/Hurton/wiki/MVP-Features)
+
 [User Stories](https://github.com/aDerocher/Hurton/wiki/User-Stories)
+
 [WireFrames](https://github.com/aDerocher/Hurton/wiki/WireFrames)
