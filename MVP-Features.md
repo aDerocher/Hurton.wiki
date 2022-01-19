@@ -1,4 +1,4 @@
-## 1. User Authentication (Sing Up, Login, Logout, Demo)
+## 1. User Authentication (Sign Up, Login, Logout, Demo)
 * Users can able to sign up, Login, and Logout.
 * Users can further test site accessibility/functionality by trying a single-click Demo Login.
 * Users cannot access or use certain features without logging in (wishlists, reviews, order history).
